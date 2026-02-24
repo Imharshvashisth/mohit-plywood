@@ -1,0 +1,1308 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohit Plywood | Premium Wood Solutions</title>
+
+
+
+    <!-- custom css -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="shortcut icon" href="assets/images/logo/fav-icon.png" type="image/x-icon">
+
+    <!-- 1. FONTS (Modern & Clean) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&family=Syne:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- 2. BOOTSTRAP CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- 3. ICONS -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.1.0/fonts/remixicon.css" rel="stylesheet" />
+
+    <style>
+
+    </style>
+</head>
+
+<body>
+
+
+    <!-- PASTE THIS HTML AT THE BOTTOM OF YOUR BODY TAG -->
+    <div class="floating-actions">
+        <!-- Email Icon -->
+        <a href="mailto:sales@mohitplywood.com" class="float-btn btn-email" data-tooltip="Email Us">
+            <i class="ri-mail-send-line"></i>
+        </a>
+
+        <!-- Call Icon -->
+        <a href="tel:+919896436302" class="float-btn btn-call" data-tooltip="Call Now">
+            <i class="ri-phone-fill"></i>
+        </a>
+
+        <!-- WhatsApp Icon -->
+        <a href="https://wa.me/919896436302" target="_blank" class="float-btn btn-whatsapp"
+            data-tooltip="Chat on WhatsApp">
+            <i class="ri-whatsapp-line"></i>
+        </a>
+    </div>
+
+
+
+    <!-- 1. TOP INFO BAR -->
+    <div class="top-bar d-none d-lg-block">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div class="d-flex align-items-center">
+                <span><i class="ri-map-pin-2-fill me-1" style="color:var(--brand-gold);"></i> Yamuna Nagar,
+                    Haryana</span>
+                <span class="sep">|</span>
+                <span><i class="ri-mail-fill me-1" style="color:var(--brand-gold);"></i> sales@mohitplywood.com</span>
+            </div>
+            <div class="d-flex align-items-center">
+                <a href="#"><i class="ri-facebook-circle-fill fs-6 me-3"></i></a>
+                <a href="#"><i class="ri-instagram-fill fs-6 me-3"></i></a>
+                <a href="#"><i class="ri-whatsapp-fill fs-6 me-3"></i></a>
+                <span class="sep ms-0 me-3">|</span>
+                <a href="#" class="fw-bold"><i class="ri-phone-fill me-1" style="color:var(--brand-gold);"></i> +91
+                    98964 36302</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. MAIN NAVBAR -->
+    <nav class="navbar navbar-expand-lg" id="navbar">
+        <div class="container">
+            <!-- LOGO -->
+            <a class="navbar-brand py-0" href="index.html">
+                <img src="assets/images/logo/mohit-plywood-logo.png" alt="Mohit Plywood">
+            </a>
+
+            <!-- MOBILE TOGGLE -->
+            <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="offcanvas"
+                data-bs-target="#mobileMenu">
+                <i class="ri-menu-line"></i>
+            </button>
+
+            <!-- DESKTOP NAV -->
+            <div class="collapse navbar-collapse justify-content-end d-none d-lg-block">
+                <ul class="navbar-nav align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about-us.html">About Us</a>
+                    </li>
+                    <li class="nav-item dropdown ">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" aria-expanded="false">
+                            Products
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="plywood.html">Plywoods</a></li>
+                            <li><a class="dropdown-item" href="block-boards.html">Block Board</a></li>
+                            <li><a class="dropdown-item" href="flush-doors.html">Flush Doors</a></li>
+                            <li><a class="dropdown-item" href="marine-plywood.html">Marine Plywood</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact-us.html">Contact Us</a>
+                    </li>
+                    <li class="nav-item ms-lg-4">
+                        <a href="contact-us.html" class="btn btn-factory">GET QUOTE</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 3. MOBILE MENU -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="mobileMenu">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title">MENU</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <div class="d-flex flex-column gap-2">
+                <a href="index.html" class="mobile-nav-link">Home</a>
+                <a href="about-us.html" class="mobile-nav-link">About Us</a>
+                <div>
+                    <a class="mobile-nav-link mobile-dropdown-toggle" data-bs-toggle="collapse"
+                        href="#mobileProdCollapse" role="button" aria-expanded="false">
+                        Products <i class="ri-add-line"></i>
+                    </a>
+                    <div class="collapse" id="mobileProdCollapse">
+                        <div class="mobile-dropdown-menu">
+                            <a href="plywood.html" class="mobile-sub-link">Plywoods</a>
+                            <a href="block-boards.html" class="mobile-sub-link">Block Board</a>
+                            <a href="flush-doors.html" class="mobile-sub-link">Flush Doors</a>
+                            <a href="marine-plywood.html" class="mobile-sub-link">Marine Plywood</a>
+                        </div>
+                    </div>
+                </div>
+                <a href="contact-us.html" class="mobile-nav-link">Contact Us</a>
+            </div>
+            <div class="mobile-footer">
+                <a href="#" class="btn btn-outline-light w-100 rounded-0 py-3 fw-bold mb-4">GET A QUOTE</a>
+                <div class="d-flex gap-3 justify-content-center mb-3">
+                    <a href="#" class="text-white fs-4"><i class="ri-facebook-circle-fill"></i></a>
+                    <a href="#" class="text-white fs-4"><i class="ri-instagram-fill"></i></a>
+                    <a href="#" class="text-white fs-4"><i class="ri-whatsapp-fill"></i></a>
+                </div>
+                <div class="text-center text-white-50 small">
+                    <p class="mb-1"><i class="ri-phone-fill"></i> +91 98964 36302</p>
+                    <p class="mb-0"><i class="ri-mail-fill"></i> sales@mohitplywood.com</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 4. HERO SECTION (THE ELEGANT FULL-SCREEN EDIT) -->
+    <section class="hero-section">
+
+        <!-- Floating Socials -->
+        <div class="hero-socials d-none d-lg-flex">
+            <div class="vertical-line"></div>
+            <a href="#" class="social-icon"><i class="ri-facebook-fill"></i></a>
+            <a href="#" class="social-icon"><i class="ri-instagram-line"></i></a>
+            <a href="#" class="social-icon"><i class="ri-whatsapp-line"></i></a>
+            <div class="vertical-line"></div>
+        </div>
+
+        <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="3000">
+            <div class="carousel-inner">
+
+                <!-- Slide 1 -->
+                <div class="carousel-item active">
+                    <div class="hero-bg-image" style="background-image: url('assets/images/banner/home-ban-1.jpeg');">
+                    </div>
+                    <div class="hero-overlay"></div>
+                    <div class="container-fluid h-100">
+                        <div class="hero-content">
+                            <span class="hero-label">ISO 9001:2015</span>
+                            <h1 class="hero-title">
+                                Crafting<br>Excellence
+                            </h1>
+                            <p class="hero-desc">Experience the finest Marine Grade Plywood tailored for modern
+                                architectural masterpieces. Engineered for strength and beauty.</p>
+                            <a href="#" class="hero-btn">Explore Products <i class="ri-arrow-right-line"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="carousel-item">
+                    <div class="hero-bg-image" style="background-image: url('assets/images/banner/home-ban-2.jpeg');">
+                    </div>
+                    <div class="hero-overlay"></div>
+                    <div class="container-fluid h-100">
+                        <div class="hero-content">
+                            <span class="hero-label">Waterproof</span>
+                            <h1 class="hero-title">
+                                Engineered<br>Strength
+                            </h1>
+                            <p class="hero-desc">Termite-proof, water-resistant, and structurally superior block boards
+                                built to withstand generations of use.</p>
+                            <a href="#" class="hero-btn">View Specs <i class="ri-arrow-right-line"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 3 -->
+                <div class="carousel-item">
+                    <div class="hero-bg-image" style="background-image: url('assets/images/banner/home-ban-3.jpeg');">
+                    </div>
+                    <div class="hero-overlay"></div>
+                    <div class="container-fluid h-100">
+                        <div class="hero-content">
+                            <span class="hero-label">Eco Friendly</span>
+                            <h1 class="hero-title">
+                                Sustainable<br>Future
+                            </h1>
+                            <p class="hero-desc">Sustainably sourced wood veneers and decoratives that bring the warmth
+                                of nature into your home responsibly.</p>
+                            <a href="#" class="hero-btn">Contact Us <i class="ri-arrow-right-line"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Modern Progress Indicators -->
+            <div class="hero-indicators">
+                <div class="indicator-item active" data-bs-target="#heroCarousel" data-bs-slide-to="0"></div>
+                <div class="indicator-item" data-bs-target="#heroCarousel" data-bs-slide-to="1"></div>
+                <div class="indicator-item" data-bs-target="#heroCarousel" data-bs-slide-to="2"></div>
+            </div>
+
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- ... existing navbar & hero section ... -->
+    </section>
+
+    <!-- 5. ABOUT US SECTION (CLEAN & SIMPLE) -->
+    <section class="section-padding" id="about">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <!-- Left Side: Simple Image -->
+                <div class="col-lg-6 mb-5 mb-lg-0">
+                    <div class="about-img-wrapper">
+                        <img src="assets/images/about-img/about-img.jpeg" alt="Mohit Plywood Factory"
+                            class="about-main-img">
+
+                        <!-- Badge -->
+                        <div class="experience-badge">
+                            <span class="years">25+</span>
+                            <span class="text">Years of<br>Trust</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Side: Content -->
+                <div class="col-lg-6 ps-lg-5">
+                    <h6 class="text-gold text-uppercase fw-bold mb-2" style="letter-spacing: 2px;">Since 1999</h6>
+                    <h2 class="display-5 font-heading fw-bold mb-4 text-dark">Excellence in Every Layer.</h2>
+                    <p class="text-muted lead mb-4" style="font-size: 1.1rem; line-height: 1.6;">
+                        We are a leading manufacturer of premium <span class="text-dark fw-bold">Plywood, Block Boards,
+                            and Flush Doors</span>.
+                        Situated in Haryana, we combine technology with tradition to craft wood that lasts.
+                    </p>
+
+                    <p class="text-muted mb-5">
+                        Our products are Water Resistant (WR) and termite proof. Trusted by builders across India under
+                        our brands <strong>Spider Gold, Wodindo, and Golden Safari</strong>.
+                    </p>
+
+                    <!-- Features List (Simple Grid) -->
+                    <div class="row g-4 mb-5">
+                        <div class="col-sm-6">
+                            <div class="feature-item d-flex align-items-center">
+                                <div class="icon-box"><i class="ri-verified-badge-fill"></i></div>
+                                <div class="ms-3">
+                                    <h6 class="feature-title">ISO 9001:2015</h6>
+                                    <small class="text-muted">Certified Quality</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="feature-item d-flex align-items-center">
+                                <div class="icon-box"><i class="ri-drop-fill"></i></div>
+                                <div class="ms-3">
+                                    <h6 class="feature-title">100% Waterproof</h6>
+                                    <small class="text-muted">Boiling Water Proof</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="feature-item d-flex align-items-center">
+                                <div class="icon-box"><i class="ri-shield-check-fill"></i></div>
+                                <div class="ms-3">
+                                    <h6 class="feature-title">Termite Proof</h6>
+                                    <small class="text-muted">GLP Technology</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="feature-item d-flex align-items-center">
+                                <div class="icon-box"><i class="ri-leaf-fill"></i></div>
+                                <div class="ms-3">
+                                    <h6 class="feature-title">Eco Friendly</h6>
+                                    <small class="text-muted">Sustainable Wood</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Action Button -->
+                    <a href="#" class="btn-read-more">
+                        Read Our Story <i class="ri-arrow-right-line"></i>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+    <!-- 6. PRODUCTS SECTION (STYLISH & MINIMAL) -->
+    <section class="section-padding bg-light-gray" id="products">
+        <div class="container">
+
+            <!-- Modern Split Header -->
+            <div class="row section-header-modern align-items-end">
+                <div class="col-lg-6">
+                    <span class="header-label">Premium Collection</span>
+                    <h2 class="header-title-large">
+                        Crafted for <br> <span style="color: var(--brand-maroon);">Perfection.</span>
+                    </h2>
+                </div>
+                <div class="col-lg-5 offset-lg-1">
+                    <p class="header-desc">
+                        Explore our exclusive range of Plywood, Block Boards, and Flush Doors.
+                        Engineered with precision to deliver unmatched strength, durability, and style for your dream
+                        spaces.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="row g-4">
+
+                <!-- Product 1 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="product-card-modern">
+                        <div class="prod-img-wrap">
+                            <span class="prod-badge">Trending</span>
+                            <img src="assets/images/products/marine-plywood.jpeg" alt="Marine Plywood" class="prod-img">
+                            <div class="prod-overlay"></div>
+                            <div class="action-btn-wrap">
+                                <a href="#" class="btn-quick-view">View Details</a>
+                            </div>
+                        </div>
+                        <div class="prod-details">
+                            <span class="prod-cat">Plywood</span>
+                            <h4 class="prod-title">Marine Grade Plywood</h4>
+                            <div class="prod-sep"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="product-card-modern">
+                        <div class="prod-img-wrap">
+                            <img src="assets/images/products/plywood.jpeg" alt="Commercial Plywood" class="prod-img">
+                            <div class="prod-overlay"></div>
+                            <div class="action-btn-wrap">
+                                <a href="#" class="btn-quick-view">View Details</a>
+                            </div>
+                        </div>
+                        <div class="prod-details">
+                            <span class="prod-cat">Plywood</span>
+                            <h4 class="prod-title">Commercial MR Grade</h4>
+                            <div class="prod-sep"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="product-card-modern">
+                        <div class="prod-img-wrap">
+                            <span class="prod-badge"
+                                style="background-color: var(--brand-maroon); color: #fff;">Premium</span>
+                            <img src="assets/images/products/flush-doors.jpeg" alt="Flush Door" class="prod-img">
+                            <div class="prod-overlay"></div>
+                            <div class="action-btn-wrap">
+                                <a href="#" class="btn-quick-view">View Details</a>
+                            </div>
+                        </div>
+                        <div class="prod-details">
+                            <span class="prod-cat">Doors</span>
+                            <h4 class="prod-title">Wooden Flush Doors</h4>
+                            <div class="prod-sep"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="product-card-modern">
+                        <div class="prod-img-wrap">
+                            <img src="assets/images/products/block-boards.jpeg" alt="Block Board" class="prod-img">
+                            <div class="prod-overlay"></div>
+                            <div class="action-btn-wrap">
+                                <a href="#" class="btn-quick-view">View Details</a>
+                            </div>
+                        </div>
+                        <div class="prod-details">
+                            <span class="prod-cat">Boards</span>
+                            <h4 class="prod-title">Block Board</h4>
+                            <div class="prod-sep"></div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+            </div>
+
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+    <!-- 8. SPLIT CONTENT SECTION (CORE PILLARS) -->
+    <section class="split-section-wrap">
+        <div class="container-fluid p-0">
+            <div class="row g-0">
+
+                <!-- Left Side: Technology -->
+                <div class="col-lg-6">
+                    <div class="split-box-left">
+                        <div class="split-icon-ring ring-gold">
+                            <i class="ri-settings-4-line"></i>
+                        </div>
+                        <span class="split-sub-label label-gold">Precision Engineering</span>
+                        <h2 class="split-heading text-white">Advanced GLP Technology.</h2>
+                        <p class="split-desc desc-light">
+                            Our manufacturing process uses state-of-the-art Glue Line Protection (GLP) technology.
+                            We employ high-pressure pressing systems and calibrated sanding machines to ensure every
+                            sheet is structurally flawless, gap-free, and perfectly flat.
+                        </p>
+                        <!-- Optional list or small detail -->
+                        <div class="d-flex gap-4 text-white-50 small text-uppercase fw-bold"
+                            style="letter-spacing: 1px;">
+                            <span><i class="ri-check-line text-warning"></i> Gap-less Core</span>
+                            <span><i class="ri-check-line text-warning"></i> Pre-Pressed</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Side: Sustainability -->
+                <div class="col-lg-6">
+                    <div class="split-box-right">
+                        <div class="split-icon-ring ring-maroon">
+                            <i class="ri-tree-line"></i>
+                        </div>
+                        <span class="split-sub-label label-maroon">Sustainable Future</span>
+                        <h2 class="split-heading text-dark">Committed to <br>Nature.</h2>
+                        <p class="split-desc desc-dark">
+                            We believe in responsible manufacturing. Our timber is sourced exclusively from sustainable
+                            agro-forestry plantations, promoting green cover.
+                            Our Eco-Friendly resins ensure that our plywood is safe for your home and safe for the
+                            planet.
+                        </p>
+                        <div class="d-flex gap-4 text-dark small text-uppercase fw-bold"
+                            style="letter-spacing: 1px; opacity: 0.7;">
+                            <span><i class="ri-check-double-line text-danger"></i> Plantation Timber</span>
+                            <span><i class="ri-check-double-line text-danger"></i> Low Emission</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- 7. COMPACT FEATURES STRIP (RESPONSIVE) -->
+    <section class="feature-strip-container" id="features">
+        <div class="container">
+
+            <!-- SECTION HEADER -->
+            <div class="feat-header-wrap">
+                <h2 class="feat-header-title">The <span style="color:#701212;"> Mohit Plywood </span> Guarantee</h2>
+                <p class="feat-header-desc">
+                    Built to last a lifetime. Our products undergo rigorous testing to ensure they meet the highest
+                    standards of durability and safety.
+                </p>
+            </div>
+
+            <!-- Responsive Flex Container (Wraps automatically) -->
+            <div class="feature-flex-row">
+
+                <!-- Feature 1 -->
+                <div class="feat-tile-item">
+                    <div class="feat-tile-img-box">
+                        <img src="https://www.bbrief.co.za/content/uploads/2024/11/how-to-termite-proof-wood.jpg"
+                            alt="Termite Proof" class="feat-tile-img">
+                    </div>
+                    <h6 class="feat-tile-title">Termite Proof</h6>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="feat-tile-item">
+                    <div class="feat-tile-img-box">
+                        <img src="https://lh7-rt.googleusercontent.com/docsz/AD_4nXe_wR1KijBpn3X6NnEUxHMfF772o_OIOissGJAj1HA2NxS70gnN5RzC7yVkOQIsWPfwids-ez05mOaZxzsraiDhmPzAxC8f964rC6q41BHQKPKxKZOvvceg3zjPqrZjScGAgtul9bHtjvFve7Fa0pGZphs?key=8HfXUCHy3D93fs3mvgGpQg"
+                            alt="Water Proof" class="feat-tile-img">
+                    </div>
+                    <h6 class="feat-tile-title">Water Proof</h6>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="feat-tile-item">
+                    <div class="feat-tile-img-box">
+                        <img src="https://images.ctfassets.net/s4ybdu2ld1ox/3ZtW43pZU3qWw6GBkjEMQd/d6740b18e22143f32a33b491e9cf313d/roof_plywood.jpeg?w=1500&h=841&fl=progressive&q=70&fm=jpg&bg=transparent"
+                            alt="High Strength" class="feat-tile-img">
+                    </div>
+                    <h6 class="feat-tile-title">High Strength</h6>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="feat-tile-item">
+                    <div class="feat-tile-img-box">
+                        <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?q=80&w=400&auto=format&fit=crop"
+                            alt="Eco Friendly" class="feat-tile-img">
+                    </div>
+                    <h6 class="feat-tile-title">Eco Friendly</h6>
+                </div>
+
+                <!-- Feature 5 -->
+                <div class="feat-tile-item">
+                    <div class="feat-tile-img-box">
+                        <img src="https://cpimg.tistatic.com/6795925/b/4/calibrated-plywood.jpg" alt="Calibrated"
+                            class="feat-tile-img">
+                    </div>
+                    <h6 class="feat-tile-title">Calibrated</h6>
+                </div>
+
+                <!-- Feature 6 -->
+                <div class="feat-tile-item">
+                    <div class="feat-tile-img-box">
+                        <img src="https://t3.ftcdn.net/jpg/18/58/12/00/360_F_1858120092_fPYEENwIhRfId2StStn4vOTR0hz1Uekj.jpg"
+                            alt="Warranty" class="feat-tile-img">
+                    </div>
+                    <h6 class="feat-tile-title">25 Years Warranty</h6>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+    <!-- 8. GALLERY SECTION HTML START -->
+    <section class="gallery-section" id="gallery">
+        <div class="container-fluid p-0">
+
+            <!-- Header -->
+            <div class="gallery-header-wrap">
+                <h2 class="gallery-title-main">Our Project <span style="color: var(--brand-maroon);"> Gallery </span>
+                </h2>
+                <p class="gallery-desc-main">
+                    Witness the elegance and strength of Mohit Plywood in action.
+                </p>
+            </div>
+
+            <!-- Slider Wrapper -->
+            <div class="gallery-container-wrapper">
+
+                <!-- Navigation Arrows -->
+                <div class="g-nav-btn g-prev-btn" id="btnPrev"><i class="ri-arrow-left-line"></i></div>
+                <div class="g-nav-btn g-next-btn" id="btnNext"><i class="ri-arrow-right-line"></i></div>
+
+                <!-- Scrollable Track -->
+                <div class="gallery-track" id="galleryTrack">
+                    <!-- Original Items -->
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=800&auto=format&fit=crop"
+                            class="gallery-thumb" alt="Interior 1">
+                        <div class="gallery-overlay">
+                            <div class="gallery-icon-circle"><i class="ri-fullscreen-line"></i></div>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1616047006789-b7af5afb8c20?q=80&w=800&auto=format&fit=crop"
+                            class="gallery-thumb" alt="Interior 2">
+                        <div class="gallery-overlay">
+                            <div class="gallery-icon-circle"><i class="ri-fullscreen-line"></i></div>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1615529182904-14819c35db37?q=80&w=800&auto=format&fit=crop"
+                            class="gallery-thumb" alt="Interior 3">
+                        <div class="gallery-overlay">
+                            <div class="gallery-icon-circle"><i class="ri-fullscreen-line"></i></div>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1617806118233-18e1de247200?q=80&w=800&auto=format&fit=crop"
+                            class="gallery-thumb" alt="Interior 4">
+                        <div class="gallery-overlay">
+                            <div class="gallery-icon-circle"><i class="ri-fullscreen-line"></i></div>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=800&auto=format&fit=crop"
+                            class="gallery-thumb" alt="Interior 5">
+                        <div class="gallery-overlay">
+                            <div class="gallery-icon-circle"><i class="ri-fullscreen-line"></i></div>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1600607686527-6fb886090705?q=80&w=800&auto=format&fit=crop"
+                            class="gallery-thumb" alt="Interior 6">
+                        <div class="gallery-overlay">
+                            <div class="gallery-icon-circle"><i class="ri-fullscreen-line"></i></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox-modal" id="lightbox">
+        <i class="ri-close-line lightbox-close" onclick="closeLightbox()"></i>
+        <img src="" alt="Full View" class="lightbox-content" id="lightboxImg">
+    </div>
+
+    <!-- Gallery Script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const track = document.getElementById('galleryTrack');
+            let items = Array.from(track.children);
+            const btnPrev = document.getElementById('btnPrev');
+            const btnNext = document.getElementById('btnNext');
+
+            // --- INFINITE LOOP SETUP ---
+            // Clone items to fill space (Prepend & Append)
+            items.slice().reverse().forEach(item => {
+                const clone = item.cloneNode(true);
+                clone.classList.add('clone');
+                track.insertBefore(clone, track.firstChild);
+            });
+            items.forEach(item => {
+                const clone = item.cloneNode(true);
+                clone.classList.add('clone');
+                track.appendChild(clone);
+            });
+
+            // Refresh items list
+            let allItems = Array.from(track.children);
+
+            // --- INITIAL POSITION LOGIC ---
+            function setInitialPosition() {
+                const itemStyle = window.getComputedStyle(allItems[0]);
+                const itemWidth = allItems[0].offsetWidth + parseFloat(itemStyle.marginLeft) + parseFloat(itemStyle.marginRight);
+
+                // Calculate position to center the FIRST original item
+                const startIndex = items.length;
+
+                const trackWidth = track.clientWidth;
+                const centerOffset = (trackWidth / 2) - (allItems[0].offsetWidth / 2);
+                const marginAdjust = parseFloat(itemStyle.marginLeft);
+
+                const startPos = (startIndex * itemWidth) - centerOffset + marginAdjust;
+
+                // Instant Scroll (No animation for initial set)
+                track.scrollTo({ left: startPos, behavior: 'auto' });
+            }
+
+            // Center Zoom Logic
+            function updateCenterItem() {
+                const trackCenter = track.getBoundingClientRect().left + track.offsetWidth / 2;
+
+                allItems.forEach(item => {
+                    const itemRect = item.getBoundingClientRect();
+                    const itemCenter = itemRect.left + itemRect.width / 2;
+                    const distance = Math.abs(trackCenter - itemCenter);
+
+                    // Tolerance
+                    if (distance < itemRect.width / 2) {
+                        item.classList.add('active-center');
+                    } else {
+                        item.classList.remove('active-center');
+                    }
+                });
+            }
+
+            // Scroll Handler (ONLY BUTTONS HAVE SMOOTH SCROLL)
+            function scrollGallery(direction) {
+                const itemStyle = window.getComputedStyle(allItems[0]);
+                const itemWidth = allItems[0].offsetWidth + parseFloat(itemStyle.marginLeft) + parseFloat(itemStyle.marginRight);
+                track.scrollBy({ left: direction * itemWidth, behavior: 'smooth' });
+            }
+
+            // Infinite Scroll Reset (INSTANT JUMP, NO SMOOTH)
+            track.addEventListener('scroll', () => {
+                updateCenterItem();
+
+                const itemStyle = window.getComputedStyle(allItems[0]);
+                const itemWidth = allItems[0].offsetWidth + parseFloat(itemStyle.marginLeft) + parseFloat(itemStyle.marginRight);
+                const originalSetWidth = items.length * itemWidth;
+
+                // Loop Jumping
+                if (track.scrollLeft >= (originalSetWidth * 2)) {
+                    track.scrollTo({ left: track.scrollLeft - originalSetWidth, behavior: 'auto' });
+                }
+                else if (track.scrollLeft <= (originalSetWidth / 2)) {
+                    track.scrollTo({ left: track.scrollLeft + originalSetWidth, behavior: 'auto' });
+                }
+            });
+
+            // Buttons
+            btnPrev.addEventListener('click', () => scrollGallery(-1));
+            btnNext.addEventListener('click', () => scrollGallery(1));
+
+            // Initial Setup
+            setTimeout(() => {
+                setInitialPosition();
+                updateCenterItem();
+            }, 50);
+
+            // Re-calculate on resize
+            window.addEventListener('resize', () => {
+                // setInitialPosition(); // removed auto-reset on resize to prevent jumpiness
+                updateCenterItem();
+            });
+
+            // Lightbox Logic
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImg = document.getElementById('lightboxImg');
+
+            track.addEventListener('click', (e) => {
+                const item = e.target.closest('.gallery-item');
+                if (item) {
+                    const img = item.querySelector('img').src;
+                    lightboxImg.src = img;
+                    lightbox.classList.add('active');
+                    document.body.style.overflow = 'hidden';
+                }
+            });
+
+            window.closeLightbox = function () {
+                lightbox.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            }
+
+            lightbox.addEventListener('click', (e) => {
+                if (e.target === lightbox) closeLightbox();
+            });
+        });
+    </script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- TESTIMONIALS SECTION -->
+    <section class="testi-section" id="testimonials">
+        <div class="container">
+
+            <!-- Header -->
+            <div class="testi-header">
+                <h2 class="testi-title">Client Stories</h2>
+                <p class="testi-desc">Trusted by architects, interior designers, and homeowners across India.</p>
+            </div>
+
+            <!-- Slider Container -->
+            <div class="testi-window">
+                <div class="testi-track" id="testiTrack">
+
+                    <!-- Card 1 -->
+                    <div class="testi-card-wrap">
+                        <div class="testi-card">
+                            <i class="ri-double-quotes-r quote-icon"></i>
+                            <div class="testi-stars">
+                                <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i
+                                    class="ri-star-fill"></i><i class="ri-star-fill"></i>
+                            </div>
+                            <p class="testi-text">"Mohit Plywood has been my go-to for all premium projects. The Marine
+                                Grade plywood is truly water-resistant and the finish is impeccable. Highly recommended
+                                for luxury interiors."</p>
+                            <div class="testi-user">
+                                <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=200&auto=format&fit=crop"
+                                    class="user-img" alt="User">
+                                <div class="user-info">
+                                    <h5>Rajesh Verma</h5>
+                                    <span>Architect, Delhi</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="testi-card-wrap">
+                        <div class="testi-card">
+                            <i class="ri-double-quotes-r quote-icon"></i>
+                            <div class="testi-stars">
+                                <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i
+                                    class="ri-star-fill"></i><i class="ri-star-fill"></i>
+                            </div>
+                            <p class="testi-text">"We used their flush doors for our new office complex. The structural
+                                strength and termite-proof guarantee gave us peace of mind. Excellent quality and
+                                service."</p>
+                            <div class="testi-user">
+                                <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=200&auto=format&fit=crop"
+                                    class="user-img" alt="User">
+                                <div class="user-info">
+                                    <h5>Sneha Kapoor</h5>
+                                    <span>Interior Designer</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="testi-card-wrap">
+                        <div class="testi-card">
+                            <i class="ri-double-quotes-r quote-icon"></i>
+                            <div class="testi-stars">
+                                <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i
+                                    class="ri-star-fill"></i><i class="ri-star-half-fill"></i>
+                            </div>
+                            <p class="testi-text">"The precision calibration of their plywood sheets made the carpentry
+                                work so much easier. No gaps, no warping. A fantastic product for modular furniture."
+                            </p>
+                            <div class="testi-user">
+                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=200&auto=format&fit=crop"
+                                    class="user-img" alt="User">
+                                <div class="user-info">
+                                    <h5>Amit Singh</h5>
+                                    <span>Furniture Manufacturer</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="testi-card-wrap">
+                        <div class="testi-card">
+                            <i class="ri-double-quotes-r quote-icon"></i>
+                            <div class="testi-stars">
+                                <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i
+                                    class="ri-star-fill"></i><i class="ri-star-fill"></i>
+                            </div>
+                            <p class="testi-text">"I renovated my home last year using Mohit Plywood. Despite the heavy
+                                rains this season, there's absolutely no swelling or damage. 10/10 for durability."</p>
+                            <div class="testi-user">
+                                <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+                                    class="user-img" alt="User">
+                                <div class="user-info">
+                                    <h5>Priya Sharma</h5>
+                                    <span>Homeowner</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Indicators -->
+            <div class="testi-indicators" id="testiDots">
+                <div class="t-dot active" onclick="goToSlide(0)"></div>
+                <div class="t-dot" onclick="goToSlide(1)"></div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- BLOGS SECTION -->
+    <section class="blog-section" id="blogs">
+        <div class="container">
+
+            <!-- Header -->
+            <div class="testi-header">
+                <h2 class="testi-title">Latest Insights</h2>
+                <p class="testi-desc">Trends, tips, and expert advice on modern interiors and wood solutions.</p>
+            </div>
+
+            <!-- Blog Grid -->
+            <div class="blog-grid">
+
+                <!-- Blog 1 -->
+                <div class="blog-card">
+                    <div class="blog-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1617104424032-b9bd6972d0e4?q=80&w=800&auto=format&fit=crop"
+                            class="blog-img" alt="Plywood Kitchen">
+                        <div class="blog-date-badge">
+                            <span class="bd-day">12</span>
+                            <span class="bd-month">Oct</span>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-meta">Interiors</span>
+                        <h3 class="blog-title"><a href="#">Choosing the Right Plywood for Kitchens</a></h3>
+                        <p class="blog-excerpt">Why BWP grade plywood is the ultimate choice for moisture-prone areas
+                            like modern modular kitchens.</p>
+                        <a href="#" class="blog-link">Read More <i class="ri-arrow-right-line"></i></a>
+                    </div>
+                </div>
+
+                <!-- Blog 2 -->
+                <div class="blog-card">
+                    <div class="blog-img-wrap">
+                        <img src="https://www.greenply.com:5001/originalfile1744623657581-1219.png" class="blog-img"
+                            alt="Termite Protection">
+                        <div class="blog-date-badge">
+                            <span class="bd-day">25</span>
+                            <span class="bd-month">Sep</span>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-meta">Technology</span>
+                        <h3 class="blog-title"><a href="#">What makes Plywood Termite Proof?</a></h3>
+                        <p class="blog-excerpt">Understanding the GLP technology and chemical treatments that protect
+                            your furniture from pests forever.</p>
+                        <a href="#" class="blog-link">Read More <i class="ri-arrow-right-line"></i></a>
+                    </div>
+                </div>
+
+                <!-- Blog 3 -->
+                <div class="blog-card">
+                    <div class="blog-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=800&auto=format&fit=crop"
+                            class="blog-img" alt="Sustainable Wood">
+                        <div class="blog-date-badge">
+                            <span class="bd-day">08</span>
+                            <span class="bd-month">Sep</span>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-meta">Sustainability</span>
+                        <h3 class="blog-title"><a href="#">The Future of Eco-Friendly Timber</a></h3>
+                        <p class="blog-excerpt">How sourcing form sustainable agro-forestry plantations contributes to a
+                            greener planet without compromising quality.</p>
+                        <a href="#" class="blog-link">Read More <i class="ri-arrow-right-line"></i></a>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- JS Logic for Auto Slide (Group of 2) -->
+    <script>
+        const testiTrack = document.getElementById('testiTrack');
+        const dots = document.querySelectorAll('.t-dot');
+        const totalSlides = 2; // Since we have 4 cards and show 2 at a time (4/2 = 2 slides)
+        let currentTestiSlide = 0;
+        let slideInterval;
+
+        function updateTestiSlider() {
+            // Determine percentage based on screen size (50% desktop, 100% mobile)
+            const isMobile = window.innerWidth <= 991;
+
+            if (isMobile) {
+                // Mobile: Slide 1 by 1 (0 to 3)
+                // Need to adjust totalSlides logic for mobile if strictly 1 by 1 needed
+                // For simplicity here, mobile will also use the same index logic but translate differently
+                const translateVal = currentTestiSlide * 100;
+                testiTrack.style.transform = `translateX(-${translateVal}%)`;
+            } else {
+                // Desktop: Slide by Group of 2 (0 or 1)
+                // Slide 0 shows 0% translate, Slide 1 shows -100% translate (showing next group)
+                const translateVal = currentTestiSlide * 100; // 100% width moves 2 cards
+                testiTrack.style.transform = `translateX(-${translateVal}%)`;
+            }
+
+            // Update Dots
+            dots.forEach(d => d.classList.remove('active'));
+            // Map current slide index to dots (Modulo used for safety)
+            if (dots[currentTestiSlide]) dots[currentTestiSlide].classList.add('active');
+        }
+
+        function nextSlide() {
+            const isMobile = window.innerWidth <= 991;
+            const maxSlides = isMobile ? 4 : 2; // 4 pages on mobile, 2 pages on desktop
+
+            currentTestiSlide++;
+            if (currentTestiSlide >= maxSlides) {
+                currentTestiSlide = 0;
+            }
+            updateTestiSlider();
+        }
+
+        function goToSlide(index) {
+            currentTestiSlide = index;
+            updateTestiSlider();
+            resetTimer();
+        }
+
+        function resetTimer() {
+            clearInterval(slideInterval);
+            slideInterval = setInterval(nextSlide, 4000); // 4 Seconds Auto Slide
+        }
+
+        // Start Timer
+        slideInterval = setInterval(nextSlide, 4000);
+
+        // Handle Resize to reset logic if switching mobile/desktop
+        window.addEventListener('resize', () => {
+            currentTestiSlide = 0;
+            updateTestiSlider();
+        });
+    </script>
+
+
+
+
+
+
+
+
+
+
+    <!-- 9. CONTACT SECTION (MODERN SPLIT - EQUAL HEIGHT) -->
+    <section class="contact-split-section" id="contact">
+        <div class="contact-row">
+
+            <!-- LEFT: Pure Image (No Content) -->
+            <div class="contact-image-col">
+                <!-- Image handles itself via background-image CSS -->
+            </div>
+
+            <!-- RIGHT: Sexy Form -->
+            <div class="contact-form-col">
+                <div class="form-wrapper">
+                    <span class="form-header-small">Get In Touch</span>
+                    <h2 class="form-heading">Let's Build Something<br>Great Together.</h2>
+
+                    <form action="#">
+
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="modern-input-group">
+                                    <input type="text" class="modern-input" placeholder=" " required>
+                                    <label class="modern-label">Your Name</label>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="modern-input-group">
+                                    <input type="tel" class="modern-input" placeholder=" " required>
+                                    <label class="modern-label">Phone Number</label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="modern-input-group">
+                            <input type="email" class="modern-input" placeholder=" " required>
+                            <label class="modern-label">Email Address</label>
+                        </div>
+
+                        <div class="modern-input-group">
+                            <textarea class="modern-input" rows="1" placeholder=" "
+                                style="resize: none; height: auto; min-height: 40px;"></textarea>
+                            <label class="modern-label">How can we help you?</label>
+                        </div>
+
+                        <button type="submit" class="btn-submit-modern">
+                            <span>Send Message</span>
+                            <i class="ri-arrow-right-line"></i>
+                        </button>
+
+                    </form>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+    <!-- 10. FOOTER HTML START -->
+    <footer class="footer-section">
+        <div class="container">
+            <div class="row">
+
+                <!-- Column 1: Brand Info -->
+                <div class="col-lg-4 col-md-6 mb-4 mb-lg-0">
+                    <a href="#" class="footer-logo">
+                        <!-- Replace src with actual logo -->
+                        <img src="assets/images/logo/mohit-plywood-logo.png" alt="Mohit Plywood">
+                    </a>
+                    <p class="footer-desc">
+                        Since 1999, Mohit Plywood has been a symbol of trust. We manufacture premium Plywood, Block
+                        Boards, and Flush Doors that define durability.
+                    </p>
+                    <div class="social-bar">
+                        <a href="#" class="social-btn"><i class="ri-facebook-fill"></i></a>
+                        <a href="#" class="social-btn"><i class="ri-instagram-line"></i></a>
+                        <a href="#" class="social-btn"><i class="ri-linkedin-fill"></i></a>
+                    </div>
+                </div>
+
+                <!-- Column 2: Quick Links -->
+                <div class="col-lg-2 col-md-6 mb-4 mb-lg-0">
+                    <h5 class="footer-title">Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#products">Our Products</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Products -->
+                <div class="col-lg-2 col-md-6 mb-4 mb-lg-0">
+                    <h5 class="footer-title">Products</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">Marine Plywood</a></li>
+                        <li><a href="#">Commercial Ply</a></li>
+                        <li><a href="#">Block Boards</a></li>
+                        <li><a href="#">Flush Doors</a></li>
+                        <li><a href="#">Laminates</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 4: Contact -->
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="footer-title">Contact Us</h5>
+
+                    <div class="contact-item">
+                        <i class="ri-map-pin-line contact-icon"></i>
+                        <span>Village-Panjeton, Chhachrauli Road, Jagadhri, Distt. Yamuna Nagar, Jagadhri - 135001,
+                            Haryana, India
+                            <br> Phone :07971549488</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="ri-map-pin-line contact-icon"></i>
+                        <span>Correspondence Address : 1020, Sector-17, Huda, Jagadhri-135003</span>
+                    </div>
+
+                    <div class="contact-item">
+                        <i class="ri-phone-line contact-icon"></i>
+                        <span>+91 98964 36302</span>
+                    </div>
+
+                    <div class="contact-item">
+                        <i class="ri-mail-send-line contact-icon"></i>
+                        <span>sales@mohitplywood.com</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Copyright -->
+        <div class="footer-bottom">
+            <div class="container">
+                <p class="mb-0">© 2026 Mohit Plywood. All Rights Reserved. Designed by <a
+                        href="https://www.webadsindia.com/" target="_blank"
+                        style="text-decoration: none; color: #fff;">Web Ads India</a></p>
+            </div>
+        </div>
+    </footer>
+    <!-- FOOTER HTML END -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- SCRIPTS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Navbar Scroll
+        window.addEventListener('scroll', function () {
+            if (window.scrollY > 50) {
+                document.getElementById('navbar').classList.add('scrolled');
+            } else {
+                document.getElementById('navbar').classList.remove('scrolled');
+            }
+        });
+
+        // Initialize Carousel & Indicators
+        document.addEventListener('DOMContentLoaded', function () {
+            var myCarousel = document.querySelector('#heroCarousel');
+            var carousel = new bootstrap.Carousel(myCarousel, {
+                interval: 3000,
+                ride: 'carousel'
+            });
+
+            // Update Indicators
+            const indicators = document.querySelectorAll('.indicator-item');
+            myCarousel.addEventListener('slide.bs.carousel', event => {
+                indicators.forEach(i => i.classList.remove('active'));
+                indicators[event.to].classList.add('active');
+            });
+        });
+    </script>
+</body>
+
+</html>

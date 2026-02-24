@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohit Plywood | Premium Wood Solutions</title>
+
+
+
+    <!-- custom css -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/about.css">
+    <link rel="shortcut icon" href="assets/images/logo/fav-icon.png" type="image/x-icon">
+
+    <!-- 1. FONTS (Modern & Clean) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&family=Syne:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- 2. BOOTSTRAP CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- 3. ICONS -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.1.0/fonts/remixicon.css" rel="stylesheet" />
+
+    <style>
+
+    </style>
+</head>
+
+<body>
+
+
+    <!-- PASTE THIS HTML AT THE BOTTOM OF YOUR BODY TAG -->
+    <div class="floating-actions">
+        <!-- Email Icon -->
+        <a href="mailto:sales@mohitplywood.com" class="float-btn btn-email" data-tooltip="Email Us">
+            <i class="ri-mail-send-line"></i>
+        </a>
+
+        <!-- Call Icon -->
+        <a href="tel:+919896436302" class="float-btn btn-call" data-tooltip="Call Now">
+            <i class="ri-phone-fill"></i>
+        </a>
+
+        <!-- WhatsApp Icon -->
+        <a href="https://wa.me/919896436302" target="_blank" class="float-btn btn-whatsapp"
+            data-tooltip="Chat on WhatsApp">
+            <i class="ri-whatsapp-line"></i>
+        </a>
+    </div>
+
+
+
+    <!-- 1. TOP INFO BAR -->
+    <div class="top-bar d-none d-lg-block">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div class="d-flex align-items-center">
+                <span><i class="ri-map-pin-2-fill me-1" style="color:var(--brand-gold);"></i> Yamuna Nagar,
+                    Haryana</span>
+                <span class="sep">|</span>
+                <span><i class="ri-mail-fill me-1" style="color:var(--brand-gold);"></i> sales@mohitplywood.com</span>
+            </div>
+            <div class="d-flex align-items-center">
+                <a href="#"><i class="ri-facebook-circle-fill fs-6 me-3"></i></a>
+                <a href="#"><i class="ri-instagram-fill fs-6 me-3"></i></a>
+                <a href="#"><i class="ri-whatsapp-fill fs-6 me-3"></i></a>
+                <span class="sep ms-0 me-3">|</span>
+                <a href="#" class="fw-bold"><i class="ri-phone-fill me-1" style="color:var(--brand-gold);"></i> +91
+                    98964 36302</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. MAIN NAVBAR -->
+    <nav class="navbar navbar-expand-lg" id="navbar">
+        <div class="container">
+            <!-- LOGO -->
+            <a class="navbar-brand py-0" href="index.html">
+                <img src="assets/images/logo/mohit-plywood-logo.png" alt="Mohit Plywood">
+            </a>
+
+            <!-- MOBILE TOGGLE -->
+            <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="offcanvas"
+                data-bs-target="#mobileMenu">
+                <i class="ri-menu-line"></i>
+            </button>
+
+            <!-- DESKTOP NAV -->
+            <div class="collapse navbar-collapse justify-content-end d-none d-lg-block">
+                <ul class="navbar-nav align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about-us.html">About Us</a>
+                    </li>
+                    <li class="nav-item dropdown ">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" aria-expanded="false">
+                            Products
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="plywood.html">Plywoods</a></li>
+                            <li><a class="dropdown-item" href="block-boards.html">Block Board</a></li>
+                            <li><a class="dropdown-item" href="flush-doors.html">Flush Doors</a></li>
+                            <li><a class="dropdown-item" href="marine-plywood.html">Marine Plywood</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact-us.html">Contact Us</a>
+                    </li>
+                    <li class="nav-item ms-lg-4">
+                        <a href="contact-us.html" class="btn btn-factory">GET QUOTE</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 3. MOBILE MENU -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="mobileMenu">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title">MENU</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <div class="d-flex flex-column gap-2">
+                <a href="index.html" class="mobile-nav-link">Home</a>
+                <a href="about-us.html" class="mobile-nav-link">About Us</a>
+                <div>
+                    <a class="mobile-nav-link mobile-dropdown-toggle" data-bs-toggle="collapse"
+                        href="#mobileProdCollapse" role="button" aria-expanded="false">
+                        Products <i class="ri-add-line"></i>
+                    </a>
+                    <div class="collapse" id="mobileProdCollapse">
+                        <div class="mobile-dropdown-menu">
+                            <a href="plywood.html" class="mobile-sub-link">Plywoods</a>
+                            <a href="block-boards.html" class="mobile-sub-link">Block Board</a>
+                            <a href="flush-doors.html" class="mobile-sub-link">Flush Doors</a>
+                            <a href="marine-plywood.html" class="mobile-sub-link">Marine Plywood</a>
+                        </div>
+                    </div>
+                </div>
+                <a href="contact-us.html" class="mobile-nav-link">Contact Us</a>
+            </div>
+            <div class="mobile-footer">
+                <a href="#" class="btn btn-outline-light w-100 rounded-0 py-3 fw-bold mb-4">GET A QUOTE</a>
+                <div class="d-flex gap-3 justify-content-center mb-3">
+                    <a href="#" class="text-white fs-4"><i class="ri-facebook-circle-fill"></i></a>
+                    <a href="#" class="text-white fs-4"><i class="ri-instagram-fill"></i></a>
+                    <a href="#" class="text-white fs-4"><i class="ri-whatsapp-fill"></i></a>
+                </div>
+                <div class="text-center text-white-50 small">
+                    <p class="mb-1"><i class="ri-phone-fill"></i> +91 98964 36302</p>
+                    <p class="mb-0"><i class="ri-mail-fill"></i> sales@mohitplywood.com</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- 1. HERO SECTION (GLASSY & PARALLAX) -->
+    <header class="page-header">
+        <div class="header-content">
+            <h1 class="page-title">Legacy of Excellence</h1>
+            <div class="breadcrumb-custom">
+                Home <span>/</span> About Us
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. OUR STORY (LAYERED & ANIMATED) -->
+    <section class="story-section">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <!-- Layered Images -->
+                <div class="col-lg-6">
+                    <div class="story-img-group">
+                        <div class="img-wrapper img-large-wrap">
+                            <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?q=80&w=2070&auto=format&fit=crop"
+                                alt="Factory" class="story-img">
+                        </div>
+                        <div class="img-wrapper img-small-wrap">
+                            <img src="https://images.unsplash.com/photo-1533090161767-e6ffed986c88?q=80&w=2069&auto=format&fit=crop"
+                                alt="Wood Detail" class="story-img">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Text Content -->
+                <div class="col-lg-6">
+                    <div class="story-content">
+                        <span class="story-label">Our Journey</span>
+                        <h2 class="story-heading font-heading">Defining Strength Since 1999</h2>
+                        <p class="story-text">
+                            From a humble beginning in Yamuna Nagar to becoming a household name in India, Mohit Plywood
+                            has always stood for one thing: <strong>Uncompromised Quality.</strong>
+                        </p>
+                        <p class="story-text">
+                            Over the last 25 years, we have evolved from traditional manufacturing to incorporating
+                            state-of-the-art <strong>GLP (Glue Line Protection)</strong> technology. Our passion for
+                            wood and commitment to sustainability drives us to create products that don't just build
+                            houses, but build trust.
+                        </p>
+
+                        <div class="signature-box">
+                            <div class="signature">Mohit Bansal</div>
+                            <small class="text-muted text-uppercase fw-bold" style="letter-spacing: 1px;">Managing
+                                Partner</small>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. MISSION & VISION (DARK LUXURY CARDS) -->
+    <section class="mv-section">
+        <div class="container">
+            <div class="row g-4">
+
+                <!-- Mission -->
+                <div class="col-md-6">
+                    <div class="mv-card">
+                        <i class="ri-focus-2-line mv-icon"></i>
+                        <h3 class="mv-title">Our Mission</h3>
+                        <p class="mv-desc">
+                            To engineer plywood solutions that set global benchmarks in durability and water resistance.
+                            We strive to provide every Indian home with wood that is safe, strong, and sustainably
+                            sourced.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Vision -->
+                <div class="col-md-6">
+                    <div class="mv-card">
+                        <i class="ri-eye-2-line mv-icon"></i>
+                        <h3 class="mv-title">Our Vision</h3>
+                        <p class="mv-desc">
+                            To be the undisputed leader in the plywood industry, recognized for our innovation,
+                            eco-friendly practices, and an unwavering commitment to customer satisfaction across
+                            generations.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. STATS COUNTER (MODERN GRID) -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid-box">
+
+                <div class="stat-box">
+                    <span class="counter-num">25+</span>
+                    <span class="counter-label">Years of Trust</span>
+                </div>
+
+                <div class="stat-box">
+                    <span class="counter-num">500+</span>
+                    <span class="counter-label">Dealers Network</span>
+                </div>
+
+                <div class="stat-box">
+                    <span class="counter-num">1M+</span>
+                    <span class="counter-label">Happy Clients</span>
+                </div>
+
+                <div class="stat-box">
+                    <span class="counter-num">100%</span>
+                    <span class="counter-label">Quality Assured</span>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- 10. FOOTER HTML START -->
+    <footer class="footer-section">
+        <div class="container">
+            <div class="row">
+
+                <!-- Column 1: Brand Info -->
+                <div class="col-lg-4 col-md-6 mb-4 mb-lg-0">
+                    <a href="#" class="footer-logo">
+                        <!-- Replace src with actual logo -->
+                        <img src="assets/images/logo/mohit-plywood-logo.png" alt="Mohit Plywood">
+                    </a>
+                    <p class="footer-desc">
+                        Since 1999, Mohit Plywood has been a symbol of trust. We manufacture premium Plywood, Block
+                        Boards, and Flush Doors that define durability.
+                    </p>
+                    <div class="social-bar">
+                        <a href="#" class="social-btn"><i class="ri-facebook-fill"></i></a>
+                        <a href="#" class="social-btn"><i class="ri-instagram-line"></i></a>
+                        <a href="#" class="social-btn"><i class="ri-linkedin-fill"></i></a>
+                    </div>
+                </div>
+
+                <!-- Column 2: Quick Links -->
+                <div class="col-lg-2 col-md-6 mb-4 mb-lg-0">
+                    <h5 class="footer-title">Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#products">Our Products</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Products -->
+                <div class="col-lg-2 col-md-6 mb-4 mb-lg-0">
+                    <h5 class="footer-title">Products</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">Marine Plywood</a></li>
+                        <li><a href="#">Commercial Ply</a></li>
+                        <li><a href="#">Block Boards</a></li>
+                        <li><a href="#">Flush Doors</a></li>
+                        <li><a href="#">Laminates</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 4: Contact -->
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="footer-title">Contact Us</h5>
+
+                    <div class="contact-item">
+                        <i class="ri-map-pin-line contact-icon"></i>
+                        <span>Village-Panjeton, Chhachrauli Road, Jagadhri, Distt. Yamuna Nagar, Jagadhri - 135001,
+                            Haryana, India
+                            <br> Phone :07971549488</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="ri-map-pin-line contact-icon"></i>
+                        <span>Correspondence Address : 1020, Sector-17, Huda, Jagadhri-135003</span>
+                    </div>
+
+                    <div class="contact-item">
+                        <i class="ri-phone-line contact-icon"></i>
+                        <span>+91 98964 36302</span>
+                    </div>
+
+                    <div class="contact-item">
+                        <i class="ri-mail-send-line contact-icon"></i>
+                        <span>sales@mohitplywood.com</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Copyright -->
+        <div class="footer-bottom">
+            <div class="container">
+                <p class="mb-0">© 2026 Mohit Plywood. All Rights Reserved. Designed by <a
+                        href="https://www.webadsindia.com/" target="_blank"
+                        style="text-decoration: none; color: #fff;">Web Ads India</a></p>
+            </div>
+        </div>
+    </footer>
+    <!-- FOOTER HTML END -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- SCRIPTS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Navbar Scroll
+        window.addEventListener('scroll', function () {
+            if (window.scrollY > 50) {
+                document.getElementById('navbar').classList.add('scrolled');
+            } else {
+                document.getElementById('navbar').classList.remove('scrolled');
+            }
+        });
+
+        // Initialize Carousel & Indicators
+        document.addEventListener('DOMContentLoaded', function () {
+            var myCarousel = document.querySelector('#heroCarousel');
+            var carousel = new bootstrap.Carousel(myCarousel, {
+                interval: 3000,
+                ride: 'carousel'
+            });
+
+            // Update Indicators
+            const indicators = document.querySelectorAll('.indicator-item');
+            myCarousel.addEventListener('slide.bs.carousel', event => {
+                indicators.forEach(i => i.classList.remove('active'));
+                indicators[event.to].classList.add('active');
+            });
+        });
+    </script>
+</body>
+
+</html>
